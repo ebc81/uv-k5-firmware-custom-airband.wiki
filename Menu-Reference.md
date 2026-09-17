@@ -101,5 +101,5 @@ its setting survives.
 `POWER`, `MONITOR`, `SCAN`, `FM RADIO`, `LOCK KEYPAD`, `SWITCH VFO`, `VFO/MR`, `SWITCH DEMODUL`
 and `SPECTRUM`.
 
-**`SPECTRUM` is not on a fixed key** — assign it to one of these if you want the spectrum
-analyzer. Transmit-only actions (`VOX`, `ALARM`, `1750HZ`) are not offered.
+The spectrum analyzer is already on **`F` + `5`**; assigning `SPECTRUM` to a side key here is
+just an alternative. Transmit-only actions (`VOX`, `ALARM`, `1750HZ`) are not offered.

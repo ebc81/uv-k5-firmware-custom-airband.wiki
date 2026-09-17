@@ -100,8 +100,10 @@ remembering which memory is TWR and which is GND.
 
 ## Spectrum analyzer
 
-fagci's spectrum analyzer is compiled in. It is not on a fixed key: assign **`SPECTRUM`** to one
-of the configurable buttons using `F1Shrt`, `F1Long`, `F2Shrt`, `F2Long` or `M Long` in the menu.
+fagci's spectrum analyzer is compiled in. Press **`F` + `5`** to open it.
+
+You can also assign **`SPECTRUM`** to one of the configurable buttons via `F1Shrt`, `F1Long`,
+`F2Shrt`, `F2Long` or `M Long` if you would rather have it on a side key.
 
 It is the fastest way to see which airband channels are active before committing to a scan.
 
